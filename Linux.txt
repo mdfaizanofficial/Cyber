@@ -79,3 +79,18 @@ Basic Linux commannds:
 60. tcpdump -> advance command like 'wireshark' tool. used for filtering, capture packet, filter packet etc..
 61. ping -> trace the target active or not. check server responding or not.
 62. tracepath -> trace the target path, 
+63. exit -> to exit from super user/any user.
+64. su -> to change the user. ex: su username
+
+
+
+------------------------------------------------------------------------------------------------------------------
+					USER MANAGEMENT
+#we use sudo for privilege access (to Become super user).
+
+-> add new user:- sudo useradd username
+		sudo passwd username -> to make password of new user.
+		in one line:- sudo adduser username, then add current user password to set new user password.
+-> sudo cat /etc/passwd -> list all users.
+
+-------to be continue at 18:17
