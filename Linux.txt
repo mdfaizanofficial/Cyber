@@ -55,9 +55,7 @@ Basic Linux commands:
 							- od -tx1 fileName.txt -> print hexa decimal
 							- od -c fileName.txt -> print american standard format
 43. sleep -> hold/sleep the terminal ex: sleep 12. this will hold for 12 seconds.
-
-* 44. ufw -> manage firewall rule. " Explore in details ". *
-
+	* 44. ufw -> manage firewall rule. "Explore in details". *
 45. head -> print top 10 lines.
 46. tail -> print bottom/last 10 lines, not fixed it can take 8, 9, 7, 10 lines.
 47. sort -> sort the file content.
@@ -79,12 +77,53 @@ Basic Linux commands:
 62. tracepath -> trace the target path, 
 63. exit -> to exit from super user/any user.
 64. su -> to change the user. ex: su username.
+65. hostname -> print the hostname.
+66. who -> who else logged in your system.
+67. command_name -h/--help -> get the help about any command.
+68. apropos -> this command used to find the related command like :- $apropos usb -> this will list all command related to the usb.
+
+
 
 
 ------------------------------------------------------------------------------------------------------------------
 								***NetworkChuck***
+						(Let's the check out Hack the Box)
+Linux is a Kernal. This is a middle man of OS and cpu like:- run nmap -> your Parrot OS tell to the Linux Kernal please do that.
+There is many Linux os based on Linux Kernal like: kali Linux, parrot os etc.
+Why linux is unique: 
+					i)	Open source -> anyone can create own os using Linux kernal.
+					ii)	Faster -> Light-weight & Faster.
+					iii)More secure -> why mostly hacking tools based on linux.
+-> Command Line Interface is more Faster than Graphical User Interface.
+-> Everything in Linux is a File like:- Network Settings, Devices(Hard Drive, CD etc). commands also a file in linux. 'ls' is also a file '/bin' directory but in binary format. All file in binary format inside the bin directory.
+-> We can rename any command and make another copy of a command with the different name.
 
 
+			-------------File System---------
+-> bin :- bin is a directory in root, we have essential commands files in bin directory. Every file in bin directory is in binary format.
+-> sbin :- sbin(super bin) has some special command/super essential command. only admin can access them.
+-> usr :- usr also has bin and sbin directory.
+
+$which command_name :- to check which command we are using like: /bin/command or /usr/bin/command.
+
+-> local:-	that's where software we install manually. Also stores file in binary format.
+-> lib	:-	shared library files.
+-> boot :-	has boot files.
+-> var	:-	log files.
+-> temp	:-	has temporary files.
+
+-> home :-	stored users/ users live in home directory.
+-> root :-	root lives in root directory. special user lives in special directory.
+-> dev	:-	devices lives in dev like: hard drive, cd and pen drive etc.
+-> etc 	:-	has configuration files. 
+-> mnt & media :- /media itself is usually empty. When you plug in a USB, Linux auto-creates a subfolder inside `/media`.
+				### 🔹 Example
+					1. Plug in a USB stick named **LINUXUSB** inside parrot(your username).
+					2. Linux will mount it automatically at:
+						/media/parrot/LINUXUSB
+				3. You can `cd` into it: cd /media/parrot/LINUXUSB
+					✅ In short: `/media` is Linux’s “door” for external drives, CDs, and USBs.
+-> 
 
 
 
@@ -93,7 +132,7 @@ Basic Linux commands:
 
 Process:- Instance of a running program.
 	$ps -aux -> to show all process, need to filter -> $ps -aux | grep sublime/nano etc. according to the process.
--> find the daemons in the system like: SSH to SSHD, SSHD is a daemon (d belongs to daemon).
+-> find the daemons in the system like: SSH to SSHD, SSHD is a daemon ('d' belongs to daemon).
 	$ps -aux | grep ssh -> got any sshd process called daemon.
 	$ps -aux | grep ntp -> got any ntpd process called daemon (d belongs to daemon).
 -> systemctl -> to control all our daemons.(All daemons in systemd in the form of units).
